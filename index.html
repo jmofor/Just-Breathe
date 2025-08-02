@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Just Breathe</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Quicksand:wght@400;600&display=swap');
+    body {
+      font-family: 'Quicksand', sans-serif;
+      margin: 0;
+      background: url('https://www.transparenttextures.com/patterns/watercolor.png'), linear-gradient(to bottom, #b0e0e6, #e0ffff);
+      background-size: cover;
+      background-blend-mode: overlay;
+      color: #003366;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(to right, #0096c7, #00b4d8);
+      padding: 4rem 2rem;
+      text-align: center;
+      color: white;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 4rem;
+      font-family: 'Playfair Display', serif;
+      animation: floatText 4s ease-in-out infinite;
+    }
+    @keyframes floatText {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    .hero {
+      padding: 3rem 2rem;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.9);
+      border-bottom: 4px solid #a2dff7;
+    }
+    .hero h2 {
+      color: #005f73;
+      font-size: 2.5rem;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 1rem auto;
+    }
+    .verse {
+      text-align: center;
+      font-style: italic;
+      font-size: 1rem;
+      padding: 1rem 2rem;
+      color: #005577;
+    }
+    .qr-section {
+      text-align: center;
+      margin: 2rem;
+    }
+    .qr-section img {
+      max-width: 240px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+    .content {
+      padding: 2rem;
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+    .price {
+      background: #0077b6;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .booking-form {
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+    .booking-form input,
+    .booking-form textarea {
+      padding: 0.8rem;
+      margin: 0.7rem;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 420px;
+      font-size: 1rem;
+    }
+    .booking-form button {
+      background: #0077b6;
+      color: white;
+      padding: 0.8rem 2rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .signature {
+      font-style: italic;
+      font-size: 1rem;
+      color: #003355;
+      text-align: center;
+      padding: 2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      background: #d0f0f7;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Just Breathe</h1>
+  </header>
+  <div class="hero">
+    <h2>Ready to Have an Adventure in the Water?</h2>
+    <p>This is a one-time, premium private session for adults 18 and over.</p>
+    <p>Learn how to breathe like a swimmer in just 30 minutes.</p>
+    <p>Put your head in the water without fear. Flip, float, and hold your breath calmly and confidently.</p>
+  </div>
+  <div class="verse">
+    Genesis 2:7 — "And the LORD God formed man of dust from the ground, and breathed into his nostrils the breath of life, and man became a living being."
+  </div>
+  <div class="price">
+    Premium Private Session: $10,000 USD
+  </div>
+  <div class="qr-section">
+    <h3>Scan to Pay via Zelle</h3>
+    <img src="zelle_qr.jpg" alt="Zelle QR Code" />
+    <p>Confirm your session by emailing <strong>moforjoanna71@gmail.com</strong></p>
+  </div>
+  <div class="content">
+    <h3>What’s Included</h3>
+    <ul>
+      <li>One-on-one guidance from Joanna</li>
+      <li>Fun, fear-free approach to going underwater</li>
+      <li>Techniques used by real swimmers</li>
+      <li>No pressure, just playful exploration</li>
+    </ul>
+
+    <h3>Disclaimer</h3>
+    <p>
+      Joanna is not a certified lifeguard, CPR trained, or medically licensed.
+      She does not carry any professional aquatic certifications. By participating,
+      you accept full responsibility for your physical and emotional experience.
+      Joanna cannot be held liable for any injury, discomfort, or outcomes.
+    </p>
+  </div>
+  <div class="booking-form">
+    <h3>Request Your Private Session</h3>
+    <form>
+      <input type="text" name="name" placeholder="Your Name" required /><br />
+      <input type="email" name="email" placeholder="Your Email" required /><br />
+      <textarea name="message" rows="4" placeholder="What draws you to this experience?" required></textarea><br />
+      <button type="submit">Send Request</button>
+    </form>
+  </div>
+  <div class="signature">
+    With breath and presence,<br />
+    <strong>Joanna</strong>
+  </div>
+  <footer>
+    &copy; 2025 Just Breathe. All rights reserved.
+  </footer>
+</body>
+</html>
